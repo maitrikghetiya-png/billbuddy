@@ -1,0 +1,17 @@
+{
+  "name": "BillBuddy — Hostel Expense Splitter",
+  "short_name": "BillBuddy",
+  "description": "Log hostel expenses in 5 seconds, split fairly, settle by UPI or cash, and track monthly spending.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

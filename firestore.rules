@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // DEMO-ONLY: Open rules for the 2-hour hackathon demo (no Firebase Auth).
+    // In production, require request.auth != null and group membership checks.
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}
